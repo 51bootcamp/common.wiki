@@ -190,7 +190,7 @@ request.enqueue(new Callback<Class>() {
     }
 });
 ```
-
+```
 D/OkHttp: --> GET http://10.0.2.2:8000/api/v1/class/2019-01-17/4
 D/OkHttp: --> END GET
 D/OkHttp: <-- 200 OK http://10.0.2.2:8000/api/v1/class/2019-01-17/4 (10ms)
