@@ -1,7 +1,10 @@
-**## 1. Why retrofit2?**
+**1. Why retrofit2?**
+
 REST API와 상당히 유사하게 interface를 만들어서 자동으로 Json을 parsing을 할 수 있다.
 
-**## 2. retrofit2 official tutorial**
+
+**2. retrofit2 official tutorial**
+
 add this line in build.gradle
 ```
     implementation 'com.squareup.retrofit2:retrofit:2.5.0'
@@ -29,7 +32,8 @@ Call<List<Repo>> repos = service.listRepos("Ricci0708");
 
 ```
 
-**## 3. 실제로 사용하기**
+**3. 실제로 사용하기**
+
 위에 tutorial만으로는 REST API를 이용한 JSONFILE을 파싱하거나 자동으로 클래스 object를 만드는 것은 어렵다.
 이를 하기 위해서는 
 build.gradle에
@@ -201,8 +205,9 @@ D/ClassName: A Wine Tasting
 
 이런식으로 로그가 찍힌다!
 
-**## 4. 더 알아가야할것**
+**4. 더 생각해볼것**
+
 물론 이것은 거의 간단하게만 사용하기 위해서 한것이다.
 원래라면 on failure에서 예외처리를 해주어야한다. On failure의 경우에는 서버가 아예 응답이 없거나, json파일을 파싱에 실패했을때, 들어가는 블럭이다. 서버에서 400번대의 response를 보내더라도 on success로 넘어가기 때문에 on success내에서 예외처리를 해주어야 한다.
 또한 enqueue는 비동기화 방식을 사용함으로 만약 동기화 방법을 사용해야 한다면 조금더 알아봐야할 필요가 있다.
-
+같이 공부해봐요~
