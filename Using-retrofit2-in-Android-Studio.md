@@ -202,6 +202,7 @@ D/OkHttp: <-- 200 OK http://10.0.2.2:8000/api/v1/class/2019-01-17/4 (10ms)
     {"classID": 4, "className": "A Wine Tasting", "expertName": "jmj", "minGuestCount": 6, "maxGuestCount": 10, "availableTimeTable": [{"timeTableIdx": 9, "startTime": "09 : 00 AM", "endTime": "11 : 00 AM", "isBooked": false}]}
     <-- END HTTP (223-byte body)
 D/ClassName: A Wine Tasting
+```
 
 이런식으로 로그가 찍힌다!
 
